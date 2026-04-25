@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #e0d8f0;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #9966bb;
+  font-size: 2.5em;
+}
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  background-color: #fce4f0;
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.book-card:hover {
+  background-color: #f5d0e8;
+}
+
+.book-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.book-card h3 {
+  margin: 10px 0 5px;
+}
+
+.book-card p {
+  color: gray;
+  margin-bottom: 10px;
+}
+
+.read-more-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ffb3d9;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.read-more-btn:hover {
+  background-color: #ff99cc;
+}
+
+.book-detail {
+  background-color: #fce4f0;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.book-detail img {
+  width: 250px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.book-detail p {
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #9966bb;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: #f5d0e8;
+  transition: 0.3s;
+}
+
+.back-link:hover {
+  background-color: #f0bbdd;
+  color: #8855aa;
+}
+
+.book-detail-blue {
+  background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+  color: #0d47a1;
+}
+
+.book-detail-blue h2 {
+  color: #0d47a1;
+  margin-bottom: 10px;
+}
+
+.book-detail-blue h4 {
+  color: #1565c0;
+}
+
+.book-detail-blue p {
+  color: #1565c0;
+}
+
+.back-link-blue {
+  background-color: #1e88e5;
+  color: white;
+}
+
+.back-link-blue:hover {
+  background-color: #1565c0;
+  color: white;
+}
+
+.book-detail-green {
+  background: linear-gradient(135deg, #2d5016 0%, #000000 100%);
+  color: #ffffff;
+}
+
+.book-detail-green h2 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.book-detail-green h4 {
+  color: #c8e6c9;
+}
+
+.book-detail-green p {
+  color: #e8f5e9;
+}
+
+.back-link-green {
+  background-color: #1b5e20;
+  color: white;
+}
+
+.back-link-green:hover {
+  background-color: #0d3817;
+  color: white;
+}
+
+.book-detail-light-blue {
+  background: linear-gradient(135deg, #1976d2 0%, #64b5f6 100%);
+  color: #0d47a1;
+}
+
+.book-detail-light-blue h2 {
+  color: #0d47a1;
+  margin-bottom: 10px;
+}
+
+.book-detail-light-blue h4 {
+  color: #1565c0;
+}
+
+.book-detail-light-blue p {
+  color: #1976d2;
+}
+
+.back-link-light-blue {
+  background-color: #1565c0;
+  color: white;
+}
+
+.back-link-light-blue:hover {
+  background-color: #0d47a1;
+  color: white;
+}
+
+.book-detail-blue-yellow {
+  background: linear-gradient(135deg, #1565c0 0%, #fdd835 100%);
+  color: #ffffff;
+}
+
+.book-detail-blue-yellow h2 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.book-detail-blue-yellow h4 {
+  color: #fff9c4;
+}
+
+.book-detail-blue-yellow p {
+  color: #fffde7;
+}
+
+.back-link-blue-yellow {
+  background-color: #fdd835;
+  color: #1565c0;
+}
+
+.back-link-blue-yellow:hover {
+  background-color: #fbc02d;
+  color: #0d47a1;
+}
